@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Env / secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Node / Next.js (dashboard) ----
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---- Data / artifacts ----
+*.wav
+*.mp3
+*.sqlite
+*.db
+recordings/
+data/
+*.log
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+*.swp

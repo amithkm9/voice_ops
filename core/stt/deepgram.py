@@ -1,0 +1,1 @@
+"""Deepgram streaming STT adapter."""
