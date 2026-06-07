@@ -29,8 +29,13 @@ production-ready across four modules — built on one shared `CallEvent` stream:
 Python · Pipecat · Deepgram · Microsoft Presidio · FastAPI · Next.js · Postgres · Docker · Claude
 
 ## Docs
-See [`VOICEOPS_SPEC.md`](./VOICEOPS_SPEC.md) for the full spec: architecture, diagrams,
-data model, competitive analysis, 2-month build timeline, and the build prompt.
+- **New here? Start with [`EXPLAINER.md`](./EXPLAINER.md)** — plain-English explanation anyone can follow.
+- [`VOICEOPS_SPEC.md`](./VOICEOPS_SPEC.md) — full spec: architecture, diagrams, data model, competitive analysis, build timeline.
+
+## Focus
+Wedge: **letting AI voice agents take card payments compliantly (PCI)** — the genuine gap
+incumbents (Vapi/Retell) haven't filled. Built as a learning + portfolio project with a
+path to a real product. See [`EXPLAINER.md`](./EXPLAINER.md).
 
 ## Status
 Pre-MVP. Targeting an 8-week build of the platform core + Secure module + live demo.
